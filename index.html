@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Pong (with touch, difficulty & sound)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Pong</h1>
+    <div class="scoreboard">
+      <div id="playerScore" class="score">0</div>
+      <div class="separator">-</div>
+      <div id="computerScore" class="score">0</div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="500" aria-label="Pong game"></canvas>
+
+    <div class="controls">
+      <label for="difficulty">Difficulty:</label>
+      <select id="difficulty">
+        <option value="normal" selected>Normal</option>
+        <option value="easy">Easy</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <label for="volume">Volume:</label>
+      <input id="volume" type="range" min="0" max="1" step="0.01" value="0.6">
+
+      <button id="muteBtn">Mute</button>
+
+      <button id="restartBtn">Restart</button>
+      <button id="pauseBtn">Pause</button>
+    </div>
+
+    <p class="note">Controls: Move mouse over the canvas, use Arrow Up / Arrow Down keys, or touch the canvas on mobile
+      to move the left paddle. Ball speed increases slightly on paddle hits.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
