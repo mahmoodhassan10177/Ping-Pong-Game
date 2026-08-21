@@ -62,10 +62,6 @@ The goal is simple: **hit the ball with your paddle and prevent it from passing 
 * JavaScript
 * Canvas API
 
-## 📸 Preview
-
-![Simple Pong Game](./preview.png)
-
 ## 🚀 Run Locally
 
 Clone the repository:
